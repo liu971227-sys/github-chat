@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Chat",
+  "description": "Toggle a chat panel on any GitHub page.",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "js": [
+        "extension/content-script.js"
+      ],
+      "css": [
+        "extension/content-style.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "index.html",
+        "css/*",
+        "js/*"
+      ],
+      "matches": [
+        "https://github.com/*"
+      ]
+    }
+  ]
+}
